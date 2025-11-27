@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация о Yeezy x Gap Double Layered Heavy Sweatpants Black</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 800px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1, h2 {
+            color: #000;
+        }
+        h1 {
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+        .info-section {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>Yeezy x Gap Double Layered Heavy Sweatpants Black</h1>
+    <p>Штаны **Yeezy x Gap Double Layered Heavy Sweatpants Black** — это элемент одежды из коллаборации между брендом Канье Уэста Yeezy и компанией Gap. Они известны своей плотной тканью, комфортным фасоном и минималистичным дизайном.</p>
+
+    <div class="info-section">
+        <h2>Основные характеристики:</h2>
+        <ul>
+            <li><strong>Материал и конструкция:</strong> Штаны изготовлены из плотного флисового материала (хлопок/полиэстер) и имеют <strong>двойной слой</strong>, что делает их очень теплыми и прочными. Плотность составляет около 720 г/м², что значительно выше, чем у обычных толстовок.</li>
+            <li><strong>Дизайн:</strong> Модель выполнена в стиле оверсайз (oversized fit) с широкими штанинами (wide-leg) и эластичным поясом. Дизайн минималистичный, в черном цвете.</li>
+            <li><strong>Сезонность:</strong> Идеально подходят для носки осенью, зимой и весной благодаря своей плотности.</li>
+            <li><strong>Линейка:</strong> Могут относиться к основной линии Yeezy Gap или более эксклюзивной <strong>Yeezy Gap Engineered by Balenciaga</strong>.</li>
+        </ul>
+    </div>
+
+    <div class="info-section">
+        <h2>Подробная информация о штанах:</h2>
+        <p>Ключевой особенностью является их двойная конструкция, которая придает изделию значительный вес, прочность и уникальную способность держать форму (скульптурный силуэт).</p>
+        <p>Канье стремился переосмыслить базовые предметы гардероба, используя материалы премиум-класса и необычный крой, что обеспечивает сочетание доступности (через Gap) и уникального стиля.</p>
+    </div>
+</body>
+</html>
